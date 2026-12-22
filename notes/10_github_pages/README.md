@@ -41,6 +41,7 @@
 Окрім загальних тем (`midnight`), існують теми для резюме. Тема [`sproogen/resume-theme`](https://github.com/sproogen/modern-resume-theme) будує сторінку-резюме з розділами «Про мене», «Проєкти», «Досвід», «Освіта» прямо з файлу `_config.yml` — програмувати HTML не потрібно:
 ```yml
 remote_theme: sproogen/resume-theme
+version: 2
 plugins:
   - jekyll-seo-tag
   - jekyll-remote-theme
