@@ -31,6 +31,8 @@ class Library:
 
     def return_book(self, book: Book, student: Student, current_day: int | None = None) -> bool:
         """Приймає книгу від студента та повертає її на полицю."""
+        if book not in self.books or student not in self.students:
+            return False
         if not student.return_book(book, current_day):
             return False
         self.books_shelf.append(book)
