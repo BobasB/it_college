@@ -59,6 +59,7 @@ class Student:
         book.status = BookStatus.AVAILABLE
         book.taken_by = None
         self.borrowed_books.remove(book)
-        if current_day is not None and book in self._borrow_dates:
-            self.book_reading_days[book] = current_day - self._borrow_dates.pop(book)
+        borrow_day = self._borrow_dates.pop(book, None)
+        if current_day is not None and borrow_day is not None:
+            self.book_reading_days[book] = current_day - borrow_day
         return True
